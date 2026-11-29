@@ -1,0 +1,175 @@
+NERDS names: 153 changes, 20 kept, 0 warnings
+
+rust  apps/filmcraft-cli/src/main.rs:64  '\\\r\nfilmcraft-cli: drive FilmCraft from the shell (headless engine, or the live app with --' -> '\\\r\nfilmcraft-cli: drive NERDS Studio from the shell (headless engine, or the live app with'
+rust  apps/filmcraft-cli/src/main.rs:327  "filmcraft-cli: {found} belongs to the FilmCraft desktop app's Launcher profile; the CLI ha" -> "filmcraft-cli: {found} belongs to the NERDS Studio desktop app's Launcher profile; the CLI"
+rust  apps/filmcraft/build.rs:74  'FilmCraft Nightly' -> 'NERDS Studio Nightly'
+rust  apps/filmcraft/build.rs:74  'FilmCraft' -> 'NERDS Studio'
+rust  apps/filmcraft/build.rs:75  'FilmCraft Nightly video editor' -> 'NERDS Studio Nightly video editor'
+rust  apps/filmcraft/build.rs:75  'FilmCraft video editor' -> 'NERDS Studio video editor'
+rust  apps/filmcraft/src/app_nap.rs:19  'FilmCraft plays and renders video in the background' -> 'NERDS Studio plays and renders video in the background'
+rust  apps/filmcraft/src/build_flavor.rs:15  'Open FilmCraft Nightly from ArtCraft Launcher' -> 'Open NERDS Studio Nightly from ArtCraft Launcher'
+rust  apps/filmcraft/src/build_flavor.rs:16  'This is a stable FilmCraft build; nightly-v1 requires the nightly build' -> 'This is a stable NERDS Studio build; nightly-v1 requires the nightly build'
+rust  apps/filmcraft/src/control_server.rs:162  'FilmCraft is still starting; send the request again' -> 'NERDS Studio is still starting; send the request again'
+kept  apps/filmcraft/src/dev_icon.rs:98  let body = desktop_file_content(APP_ID, "FilmCraft", exe);
+rust  apps/filmcraft/src/graphics.rs:159  'FilmCraft could not start its window: {}\\n' -> 'NERDS Studio could not start its window: {}\\n'
+rust  apps/filmcraft/src/graphics.rs:169  ' To choose a graphics mode yourself, start FilmCraft with {}.' -> ' To choose a graphics mode yourself, start NERDS Studio with {}.'
+rust  apps/filmcraft/src/graphics.rs:171  '\\n\\nFilmCraft {} ({} {})' -> '\\n\\nNERDS Studio {} ({} {})'
+rust  apps/filmcraft/src/main.rs:146  'FilmCraft {}' -> 'NERDS Studio {}'
+rust  apps/filmcraft/src/main.rs:249  'filmcraft: a nightly-v1 start does not start the stable control server; drive FilmCraft Ni' -> 'filmcraft: a nightly-v1 start does not start the stable control server; drive NERDS Studio'
+rust  apps/filmcraft/src/main.rs:296  'FilmCraft' -> 'NERDS Studio'
+rust  apps/filmcraft/src/main.rs:368  "can't start FilmCraft again in graphics mode {}: {e}" -> "can't start NERDS Studio again in graphics mode {}: {e}"
+rust  apps/filmcraft/src/main.rs:411  'FilmCraft' -> 'NERDS Studio'
+rust  apps/filmcraft/src/main.rs:427  'starting FilmCraft again in graphics mode {}' -> 'starting NERDS Studio again in graphics mode {}'
+rust  apps/filmcraft/src/main.rs:573  'The previous FilmCraft Nightly session did not finish normally. You can report a problem f' -> 'The previous NERDS Studio Nightly session did not finish normally. You can report a proble'
+rust  apps/filmcraft/src/main.rs:575  'FilmCraft Nightly could not record session health in its private profile. You can still ed' -> 'NERDS Studio Nightly could not record session health in its private profile. You can still'
+rust  apps/filmcraft/src/main.rs:619  'FilmCraft Project' -> 'NERDS Studio Project'
+rust  apps/filmcraft/src/main.rs:669  'FilmCraft Project' -> 'NERDS Studio Project'
+rust  apps/filmcraft/src/main.rs:834  'FilmCraft Project' -> 'NERDS Studio Project'
+rust  apps/filmcraft/src/native_color.rs:32  'Cannot restore FilmCraft Edit menu: {error}' -> 'Cannot restore NERDS Studio Edit menu: {error}'
+rust  apps/filmcraft/src/native_menu.rs:48  'FilmCraft' -> 'NERDS Studio'
+rust  apps/filmcraft/src/native_menu.rs:61  'About FilmCraft' -> 'About NERDS Studio'
+rust  apps/filmcraft/src/native_menu.rs:143  'FilmCraft Edit menu is unavailable' -> 'NERDS Studio Edit menu is unavailable'
+rust  apps/filmcraft/src/native_menu.rs:144  'FilmCraft Edit menu is unavailable' -> 'NERDS Studio Edit menu is unavailable'
+kept  apps/filmcraft/src/profile_root.rs:106  ["APPDATA", "LOCALAPPDATA"].into_iter().map(|key| required_base(env, key).map(|p| p.join("FilmCraft"))).collect::<Result<Vec<_>, _>>()?;
+kept  apps/filmcraft/src/profile_root.rs:109  roots.push(required_base(env, "LOCALAPPDATA")?.join("Programs").join("ArtCraft").join("FilmCraft"));
+kept  apps/filmcraft/src/profile_root.rs:112  roots.push(absolute(PathBuf::from(base), key)?.join("ArtCraft").join("FilmCraft"));
+rust  apps/filmcraft/src/profile_root.rs:166  'the nightly {label} must not use a portable FilmCraft installation or its data folder' -> 'the nightly {label} must not use a portable NERDS Studio installation or its data folder'
+kept  apps/filmcraft/src/profile_root.rs:246  ancestor.join(PORTABLE_MARKER).is_file() && (depth == 0 || ["filmcraft.exe", "filmcraft", "FilmCraft"].iter().any(|exe| ancestor.join(exe).i
+rust  apps/filmcraft/src/profile_root.rs:302  'the nightly root must not use a portable FilmCraft installation or its data folder' -> 'the nightly root must not use a portable NERDS Studio installation or its data folder'
+rust  crates/automation/src/bridge.rs:153  '{addr} is not a FilmCraft control server: something else is listening on this port' -> '{addr} is not a NERDS Studio control server: something else is listening on this port'
+rust  crates/automation/src/server.rs:566  'screenshot of the live FilmCraft window' -> 'screenshot of the live NERDS Studio window'
+rust  crates/automation/src/server.rs:582  'FilmCraft video editor (Premiere Pro-class). Every edit is an engine command: `command_lis' -> 'NERDS Studio video editor (Premiere Pro-class). Every edit is an engine command: `command_'
+kept  crates/captions/src/lib.rs:21  pub const PROGRAM: &str = "FilmCraft";
+rust  crates/codecs/src/mkv.rs:525  '{} audio (FilmCraft has no decoder for it)' -> '{} audio (NERDS Studio has no decoder for it)'
+rust  crates/codecs/src/mpeg.rs:256  '{} video in {} (FilmCraft has no decoder for it)' -> '{} video in {} (NERDS Studio has no decoder for it)'
+rust  crates/codecs/src/mpeg.rs:501  '{codec_name} audio in {} (FilmCraft has no decoder for it)' -> '{codec_name} audio in {} (NERDS Studio has no decoder for it)'
+rust  crates/codecs/src/mpeg.rs:547  '{codec_name} audio (FilmCraft has no AC-3 decoder yet)' -> '{codec_name} audio (NERDS Studio has no AC-3 decoder yet)'
+rust  crates/codecs/src/mxf.rs:303  '{} video in MXF (FilmCraft has no {} decoder)' -> '{} video in MXF (NERDS Studio has no {} decoder)'
+rust  crates/codecs/src/video.rs:214  '12-bit Motion JPEG is not supported by FilmCraft frames' -> '12-bit Motion JPEG is not supported by NERDS Studio frames'
+rust  crates/codecs/src/video.rs:319  'FilmCraft H.264' -> 'NERDS Studio H.264'
+rust  crates/codecs/src/video.rs:444  'FilmCraft HEVC' -> 'NERDS Studio HEVC'
+rust  crates/codecs/src/video.rs:572  'FilmCraft VP9' -> 'NERDS Studio VP9'
+rust  crates/codecs/src/video.rs:631  'FilmCraft VP8' -> 'NERDS Studio VP8'
+rust  crates/codecs/src/video.rs:720  'FilmCraft AV1' -> 'NERDS Studio AV1'
+rust  crates/codecs/src/video.rs:775  'FilmCraft ProRes' -> 'NERDS Studio ProRes'
+rust  crates/codecs/src/video.rs:843  'FilmCraft APV' -> 'NERDS Studio APV'
+rust  crates/codecs/src/video.rs:915  'FilmCraft DNxHD/DNxHR' -> 'NERDS Studio DNxHD/DNxHR'
+rust  crates/codecs/src/video.rs:1020  'FilmCraft MPEG-2' -> 'NERDS Studio MPEG-2'
+rust  crates/color/src/lut.rs:429  '# written by FilmCraft\\n' -> '# written by NERDS Studio\\n'
+rust  crates/dng/src/writer.rs:529  'FilmCraft Synthetic' -> 'NERDS Studio Synthetic'
+kept  crates/engine/src/aaf_omf.rs:333  craft_media::mxf::write_opatom_pcm_as(&opts, &samples, "FilmCraft", "FilmCraft", env!("CARGO_PKG_VERSION"))
+kept  crates/engine/src/aaf_omf.rs:333  craft_media::mxf::write_opatom_pcm_as(&opts, &samples, "FilmCraft", "FilmCraft", env!("CARGO_PKG_VERSION"))
+kept  crates/engine/src/autosave.rs:545  return env("APPDATA").map(|h| h.join("FilmCraft"));
+rust  crates/engine/src/demo.rs:51  'FilmCraft – Demo Project' -> 'NERDS Studio – Demo Project'
+rust  crates/engine/src/demo.rs:58  'FilmCraft – Demo Project' -> 'NERDS Studio – Demo Project'
+rust  crates/engine/src/graphic_templates.rs:100  "FilmCraft does not open Adobe .mogrt files (or other applications' template packages); it " -> "NERDS Studio does not open Adobe .mogrt files (or other applications' template packages); "
+rust  crates/engine/src/lib.rs:124  'FilmCraft-{nonce:016x}' -> 'NERDS Studio-{nonce:016x}'
+rust  crates/engine/src/presets.rs:550  'not an effect preset file (expected Premiere XML or FilmCraft JSON)' -> 'not an effect preset file (expected Premiere XML or NERDS Studio JSON)'
+rust  crates/engine/src/previews.rs:600  'FilmCraft Previews' -> 'NERDS Studio Previews'
+rust  crates/engine/src/previews.rs:613  'FilmCraft Previews' -> 'NERDS Studio Previews'
+rust  crates/engine/src/prfpset.rs:158  '{}: effects not supported by FilmCraft: {shown}{more}' -> '{}: effects not supported by NERDS Studio: {shown}{more}'
+rust  crates/engine/src/prfpset.rs:163  '{}: parameters not supported by FilmCraft: {shown}{more}' -> '{}: parameters not supported by NERDS Studio: {shown}{more}'
+rust  crates/engine/src/prfpset.rs:400  'none of its effects are supported by FilmCraft' -> 'none of its effects are supported by NERDS Studio'
+rust  crates/engine/src/project_tools.rs:127  'Selection as FilmCraft Project…' -> 'Selection as NERDS Studio Project…'
+rust  crates/engine/src/project_tools.rs:339  "the clip's media has no embedded captions FilmCraft can read (embedded CEA-608/708 caption" -> "the clip's media has no embedded captions NERDS Studio can read (embedded CEA-608/708 capt"
+rust  crates/engine/src/project_tools.rs:902  'FilmCraft GPU Acceleration (wgpu)' -> 'NERDS Studio GPU Acceleration (wgpu)'
+rust  crates/engine/src/project_tools.rs:903  'FilmCraft Software Only (CPU)' -> 'NERDS Studio Software Only (CPU)'
+rust  crates/engine/src/project_tools.rs:1188  '{} has no source settings in FilmCraft. Source settings apply to camera raw formats (R3D, ' -> '{} has no source settings in NERDS Studio. Source settings apply to camera raw formats (R3'
+rust  crates/engine/src/project_tools.rs:1210  '<?xpacket begin=\\"\\u{feff}\\" id=\\"W5M0MpCehiHzreSzNTczkc9d\\"?>\\n<x:xmpmeta xmlns:x=\\"adobe' -> '<?xpacket begin=\\"\\u{feff}\\" id=\\"W5M0MpCehiHzreSzNTczkc9d\\"?>\\n<x:xmpmeta xmlns:x=\\"adobe'
+rust  crates/engine/src/project_tools.rs:1237  'xmp:CreatorTool=\\"FilmCraft\\"' -> 'xmp:CreatorTool=\\"NERDS Studio\\"'
+rust  crates/engine/src/project_tools.rs:1426  'FilmCraft {}' -> 'NERDS Studio {}'
+rust  crates/engine/src/settings/media_cache.rs:7  'FilmCraft Media Cache' -> 'NERDS Studio Media Cache'
+rust  crates/engine/src/settings/schema.rs:356  'Changes are copied in the background a moment after each edit. If FilmCraft quits unexpect' -> 'Changes are copied in the background a moment after each edit. If NERDS Studio quits unexp'
+rust  crates/engine/src/settings/schema.rs:512  'The media cache holds render previews of unsaved projects and other files FilmCraft can re' -> 'The media cache holds render previews of unsaved projects and other files NERDS Studio can'
+rust  crates/engine/src/settings/schema.rs:538  "Hardware decoding: Auto uses the system's video decoder (VideoToolbox on macOS, Media Foun" -> "Hardware decoding: Auto uses the system's video decoder (VideoToolbox on macOS, Media Foun"
+rust  crates/engine/src/settings/schema.rs:547  'No plugins are installed. Changes will take effect the next time you start FilmCraft.' -> 'No plugins are installed. Changes will take effect the next time you start NERDS Studio.'
+rust  crates/engine/src/shortcuts.rs:60  'FilmCraft Default' -> 'NERDS Studio Default'
+rust  crates/engine/src/shortcuts.rs:1102  'not a FilmCraft keyboard shortcuts file' -> 'not a NERDS Studio keyboard shortcuts file'
+rust  crates/export/src/format.rs:552  "{} field order: FilmCraft's encoders write progressive frames" -> "{} field order: NERDS Studio's encoders write progressive frames"
+kept  crates/export/src/mxf_out.rs:14  cfg.company = "FilmCraft".into();
+kept  crates/export/src/mxf_out.rs:15  cfg.product = "FilmCraft".into();
+kept  crates/export/src/raster.rs:40  craft_dpx::rgba8_dpx10::encode_rgba8_dpx10(rgba, w, h, "FilmCraft").map_err(|e| match e {
+rust  crates/export/src/settings.rs:497  'FilmCraft {}' -> 'NERDS Studio {}'
+rust  crates/format/src/lib.rs:89  'FilmCraft {}' -> 'NERDS Studio {}'
+kept  crates/interchange/src/aaf.rs:67  company: "FilmCraft",
+kept  crates/interchange/src/aaf.rs:68  product: "FilmCraft",
+kept  crates/interchange/src/aaf.rs:70  platform: "FilmCraft",
+rust  crates/interchange/src/comp.rs:851  'a track longer than FilmCraft supports was cut short' -> 'a track longer than NERDS Studio supports was cut short'
+rust  crates/interchange/src/fcp7.rs:1224  'generator \\"{}\\" is written with a FilmCraft effect id' -> 'generator \\"{}\\" is written with a NERDS Studio effect id'
+rust  crates/interchange/src/lib.rs:62  'This format does not preserve the saved custom-color palette or its swatch names. Use a Fi' -> 'This format does not preserve the saved custom-color palette or its swatch names. Use a NE'
+rust  crates/interchange/src/lib.rs:94  'This format does not preserve marker authors or exact custom colors (including clip labels' -> 'This format does not preserve marker authors or exact custom colors (including clip labels'
+kept  crates/interchange/src/omf.rs:55  craft_aaf::Identity { company: "FilmCraft", product: "FilmCraft", version: env!("CARGO_PKG_VERSION"), platform: "FilmCraft", product_id: [0;
+kept  crates/interchange/src/omf.rs:55  craft_aaf::Identity { company: "FilmCraft", product: "FilmCraft", version: env!("CARGO_PKG_VERSION"), platform: "FilmCraft", product_id: [0;
+kept  crates/interchange/src/omf.rs:55  craft_aaf::Identity { company: "FilmCraft", product: "FilmCraft", version: env!("CARGO_PKG_VERSION"), platform: "FilmCraft", product_id: [0;
+rust  crates/project/src/gtemplate.rs:215  "this file is a ZIP archive (an Adobe .mogrt or another application's package?): FilmCraft " -> "this file is a ZIP archive (an Adobe .mogrt or another application's package?): NERDS Stud"
+rust  crates/project/src/gtemplate.rs:218  'not a FilmCraft graphics template: {0}' -> 'not a NERDS Studio graphics template: {0}'
+rust  crates/project/src/gtemplate.rs:220  'this graphics template was made by a newer FilmCraft (format version {0}; this build reads' -> 'this graphics template was made by a newer NERDS Studio (format version {0}; this build re'
+rust  crates/project/src/gtemplate.rs:468  'FilmCraft contributors' -> 'NERDS Studio contributors'
+rust  crates/project/src/gtemplate.rs:605  'Directed by\\nJordan Lee\\n\\nWritten by\\nPriya Natarajan\\n\\nEdited by\\nMarco Bianchi\\n\\nMusi' -> 'Directed by\\nJordan Lee\\n\\nWritten by\\nPriya Natarajan\\n\\nEdited by\\nMarco Bianchi\\n\\nMusi'
+rust  crates/project/src/settings.rs:87  'FilmCraft GPU Acceleration (wgpu)' -> 'NERDS Studio GPU Acceleration (wgpu)'
+rust  crates/render/src/luts.rs:79  'FilmCraft {}' -> 'NERDS Studio {}'
+rust  crates/testkit/src/golden.rs:228  'asset:        {file_name}\\n\\\r\n         title:        {title}\\n\\\r\n         author:       Fi' -> 'asset:        {file_name}\\n\\\r\n         title:        {title}\\n\\\r\n         author:       NE'
+rust  crates/testkit/src/golden.rs:242  '| `{rel}` | FilmCraft contributors | Original work: golden reference rendered by FilmCraft' -> '| `{rel}` | NERDS Studio contributors | Original work: golden reference rendered by NERDS '
+rust  crates/tts/src/formant.rs:32  'Built into FilmCraft (project licence)' -> 'Built into NERDS Studio (project licence)'
+rust  crates/ui-egui/src/app/frame.rs:237  'FilmCraft hit an error' -> 'NERDS Studio hit an error'
+rust  crates/ui-egui/src/app/frame.rs:238  'FilmCraft hit an error' -> 'NERDS Studio hit an error'
+rust  crates/ui-egui/src/crash.rs:71  '=== {} FilmCraft {} (unix {secs})\\n{summary}\\n{bt}\\n' -> '=== {} NERDS Studio {} (unix {secs})\\n{summary}\\n{bt}\\n'
+kept  crates/ui-egui/src/framework.rs:38  LazyLock::new(|| Arc::new(Host::builder(AppInfo { id: "filmcraft", name: "FilmCraft", version: env!("CARGO_PKG_VERSION") }).build()));
+rust  crates/ui-egui/src/links.rs:24  'FilmCraft on getartcraft.com' -> 'NERDS Studio on getartcraft.com'
+rust  crates/ui-egui/src/links.rs:25  'FilmCraft on GitHub' -> 'NERDS Studio on GitHub'
+rust  crates/ui-egui/src/links.rs:52  'Shows the version, community links and credits in a FilmCraft window.' -> 'Shows the version, community links and credits in a NERDS Studio window.'
+rust  crates/ui-egui/src/links.rs:53  'Looks for a newer FilmCraft release and offers to update.' -> 'Looks for a newer NERDS Studio release and offers to update.'
+rust  crates/ui-egui/src/menus.rs:165  'FilmCraft on getartcraft.com' -> 'NERDS Studio on getartcraft.com'
+rust  crates/ui-egui/src/menus.rs:166  'FilmCraft on GitHub' -> 'NERDS Studio on GitHub'
+rust  crates/ui-egui/src/menus.rs:171  'About FilmCraft' -> 'About NERDS Studio'
+rust  crates/ui-egui/src/menus.rs:1084  'Hide FilmCraft' -> 'Hide NERDS Studio'
+rust  crates/ui-egui/src/menus.rs:1084  'Quit FilmCraft' -> 'Quit NERDS Studio'
+rust  crates/ui-egui/src/native_dialogs.rs:258  'FilmCraft Project' -> 'NERDS Studio Project'
+kept  crates/ui-egui/src/os_window.rs:56  LaunchIdentity::Stable => "FilmCraft",
+rust  crates/ui-egui/src/os_window.rs:57  'FilmCraft Nightly' -> 'NERDS Studio Nightly'
+rust  crates/ui-egui/src/panels/dialogs.rs:41  'About FilmCraft' -> 'About NERDS Studio'
+rust  crates/ui-egui/src/panels/dialogs.rs:42  'About FilmCraft' -> 'About NERDS Studio'
+rust  crates/ui-egui/src/panels/dialogs.rs:512  'FilmCraft on getartcraft.com' -> 'NERDS Studio on getartcraft.com'
+rust  crates/ui-egui/src/panels/export_mode/settings.rs:24  "Not supported by FilmCraft's encoders yet" -> "Not supported by NERDS Studio's encoders yet"
+rust  crates/ui-egui/src/panels/export_mode/settings.rs:83  'H.265 (HEVC) needs a hardware encoder (NVENC on NVIDIA GPUs, VideoToolbox on macOS); none ' -> 'H.265 (HEVC) needs a hardware encoder (NVENC on NVIDIA GPUs, VideoToolbox on macOS); none '
+rust  crates/ui-egui/src/panels/export_mode/settings.rs:85  'AV1 needs a hardware encoder; none was found on this machine, and FilmCraft has no softwar' -> 'AV1 needs a hardware encoder; none was found on this machine, and NERDS Studio has no soft'
+rust  crates/ui-egui/src/panels/export_mode/settings.rs:86  "Not supported by FilmCraft's encoders yet" -> "Not supported by NERDS Studio's encoders yet"
+rust  crates/ui-egui/src/panels/export_mode/settings.rs:747  "Not supported by FilmCraft's encoders yet" -> "Not supported by NERDS Studio's encoders yet"
+rust  crates/ui-egui/src/panels/file_dialogs.rs:57  'FilmCraft was closed while “{name}” had unsaved changes.' -> 'NERDS Studio was closed while “{name}” had unsaved changes.'
+rust  crates/ui-egui/src/panels/file_dialogs.rs:59  'FilmCraft quit unexpectedly while “{name}” had unsaved changes.' -> 'NERDS Studio quit unexpectedly while “{name}” had unsaved changes.'
+rust  crates/ui-egui/src/panels/graphics_templates.rs:604  'FilmCraft Graphics Template' -> 'NERDS Studio Graphics Template'
+rust  crates/ui-egui/src/panels/graphics_templates.rs:694  'Saved as a FilmCraft graphics template (.fcgt) in your templates folder.' -> 'Saved as a NERDS Studio graphics template (.fcgt) in your templates folder.'
+rust  crates/ui-egui/src/panels/keyboard.rs:136  'FilmCraft Help…' -> 'NERDS Studio Help…'
+rust  crates/ui-egui/src/panels/keyboard.rs:137  'Quit FilmCraft' -> 'Quit NERDS Studio'
+rust  crates/ui-egui/src/panels/media_dialogs.rs:690  'FilmCraft cannot confirm this is the same footage used by linked Script takes.' -> 'NERDS Studio cannot confirm this is the same footage used by linked Script takes.'
+rust  crates/ui-egui/src/panels/menu_dialogs.rs:229  'FilmCraft Project' -> 'NERDS Studio Project'
+rust  crates/ui-egui/src/panels/sequence_settings.rs:37  'Not supported in FilmCraft yet' -> 'Not supported in NERDS Studio yet'
+rust  crates/ui-egui/src/panels/sequence_settings.rs:38  'FilmCraft always composites in linear light' -> 'NERDS Studio always composites in linear light'
+rust  crates/ui-egui/src/panels/settings.rs:772  'FilmCraft keeps the rest of the RAM free for other applications.' -> 'NERDS Studio keeps the rest of the RAM free for other applications.'
+rust  crates/ui-egui/src/updates_ui.rs:168  'FilmCraft Updates' -> 'NERDS Studio Updates'
+i18n  crates/ui-egui/src/i18n/bs.tsv  (28 lines)
+i18n  crates/ui-egui/src/i18n/cs.tsv  (26 lines)
+i18n  crates/ui-egui/src/i18n/de.tsv  (22 lines)
+i18n  crates/ui-egui/src/i18n/es.tsv  (24 lines)
+i18n  crates/ui-egui/src/i18n/fr.tsv  (27 lines)
+i18n  crates/ui-egui/src/i18n/id.tsv  (20 lines)
+i18n  crates/ui-egui/src/i18n/it.tsv  (21 lines)
+i18n  crates/ui-egui/src/i18n/ja.tsv  (27 lines)
+i18n  crates/ui-egui/src/i18n/ko.tsv  (21 lines)
+i18n  crates/ui-egui/src/i18n/pl.tsv  (25 lines)
+i18n  crates/ui-egui/src/i18n/pt-br.tsv  (20 lines)
+i18n  crates/ui-egui/src/i18n/ru.tsv  (27 lines)
+i18n  crates/ui-egui/src/i18n/sv.tsv  (28 lines)
+i18n  crates/ui-egui/src/i18n/tr.tsv  (25 lines)
+i18n  crates/ui-egui/src/i18n/uk.tsv  (5 lines)
+i18n  crates/ui-egui/src/i18n/zh-cn.tsv  (28 lines)
+win   packaging/windows/filmcraft.wxs  (6 lines)
+win   packaging/windows/install-policy.json  (27 lines)
+win   packaging/windows/nightly-package-tests.ps1  (2 lines)
+win   packaging/windows/nightly.ps1  (2 lines)
+win   packaging/windows/package.ps1  (3 lines)
+mac   packaging/macos/Info.plist.in  (5 lines)
+mac   packaging/macos/dmg/generate.py  (2 lines)
+mac   packaging/macos/package.sh  (5 lines)
+brand docs/brand/artcraft-logo-white.png <- nerds-logo-for-dark-ui.png
+brand docs/brand/artcraft-logo.png <- nerds-logo-for-light-ui.png
