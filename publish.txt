@@ -1,0 +1,9 @@
+total 448596
+-rw-r--r-- 1 runner runner       417 Dec  7 08:53 SHA256SUMS.txt
+-rw-r--r-- 1 runner runner 133073374 Dec  7 08:53 filmcraft-0.21.1-macos-universal.dmg
+-rw-r--r-- 1 runner runner 122812279 Dec  7 08:53 filmcraft-0.21.1-windows-x64-portable.zip
+-rw-r--r-- 1 runner runner 100237312 Dec  7 08:53 filmcraft-0.21.1-windows-x64.msi
+-rw-r--r-- 1 runner runner 103229619 Dec  7 08:53 filmcraft-cli-0.21.1-macos-universal.zip
+1217 /home/runner/work/_temp/notes.md
+https://github.com/nerds-coach/nerds-film/releases/tag/untagged-8ccbe883b0adcfe7080c
+https://github.com/nerds-coach/nerds-film/releases/tag/v0.21.1
