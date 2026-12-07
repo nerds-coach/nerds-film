@@ -1,0 +1,66 @@
+NERDS Studio 0.21.1 for Windows x64 (x86_64-pc-windows-msvc)
+==> cargo build (x86_64-pc-windows-msvc)
+[1m[93mwarning[0m[1m[97m: unused field `repository` in `workspace.package`[0m
+  [1m[96m--> [0mCargo.toml:11:1
+   [1m[96m|[0m
+[1m[96m11[0m [1m[96m|[0m repository = "https://github.com/storytold/filmcraft"
+   [1m[96m|[0m [1m[93m^^^^^^^^^^[0m
+   [1m[96m|[0m
+   [1m[96m= [0m[1m[97mnote[0m: `cargo::unused_workspace_package_fields` is set to `warn` by default
+[1m[96mhelp[0m: consider removing the field `workspace.package.repository`
+[1m[93mwarning[0m: workspace (manifest) generated 1 warning
+[1m[92m    Updating[0m crates.io index
+[1m[93mwarning[0m: patch `egui_demo_lib v0.37.0 (https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284)` was not used in the crate graph
+[1m[93mwarning[0m: patch `egui_inspection v0.37.0 (https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284)` was not used in the crate graph
+[1m[93mwarning[0m: patch `egui_system_font_provider v0.37.0 (https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284)` was not used in the crate graph
+[1m[96mhelp[0m: Check that the patched package version and available features are compatible
+      with the dependency requirements. If the patch has a different version from
+      what is locked in the Cargo.lock file, run `cargo update` to use the new
+      version. This may also occur with an optional dependency that is not enabled.
+[1m[92m   Compiling[0m filmcraft-color v0.21.1 (D:\a\nerds-film\nerds-film\crates\color)
+[1m[92m   Compiling[0m filmcraft-time v0.21.1 (D:\a\nerds-film\nerds-film\crates\time)
+[1m[92m   Compiling[0m filmcraft-dng v0.21.1 (D:\a\nerds-film\nerds-film\crates\dng)
+[1m[92m   Compiling[0m filmcraft-geom v0.21.1 (D:\a\nerds-film\nerds-film\crates\geom)
+[1m[92m   Compiling[0m filmcraft-frame v0.21.1 (D:\a\nerds-film\nerds-film\crates\frame)
+[1m[92m   Compiling[0m filmcraft-text v0.21.1 (D:\a\nerds-film\nerds-film\crates\text)
+[1m[92m   Compiling[0m filmcraft-media v0.21.1 (D:\a\nerds-film\nerds-film\crates\media)
+[1m[92m   Compiling[0m filmcraft-audio-dsp v0.21.1 (D:\a\nerds-film\nerds-film\crates\audio-dsp)
+[1m[92m   Compiling[0m filmcraft-project v0.21.1 (D:\a\nerds-film\nerds-film\crates\project)
+[1m[92m   Compiling[0m filmcraft-captions v0.21.1 (D:\a\nerds-film\nerds-film\crates\captions)
+[1m[92m   Compiling[0m filmcraft-render v0.21.1 (D:\a\nerds-film\nerds-film\crates\render)
+[1m[92m   Compiling[0m filmcraft-bitstream v0.21.1 (D:\a\nerds-film\nerds-film\crates\bitstream)
+[1m[92m   Compiling[0m filmcraft-matroska v0.21.1 (D:\a\nerds-film\nerds-film\crates\matroska)
+[1m[92m   Compiling[0m filmcraft-isobmff v0.21.1 (D:\a\nerds-film\nerds-film\crates\isobmff)
+[1m[92m   Compiling[0m filmcraft-codecs v0.21.1 (D:\a\nerds-film\nerds-film\crates\codecs)
+[1m[92m   Compiling[0m filmcraft-export v0.21.1 (D:\a\nerds-film\nerds-film\crates\export)
+[1m[92m   Compiling[0m filmcraft-cfb v0.21.1 (D:\a\nerds-film\nerds-film\crates\cfb)
+[1m[92m   Compiling[0m filmcraft-tts-text v0.21.1 (D:\a\nerds-film\nerds-film\crates\tts-text)
+[1m[92m   Compiling[0m filmcraft-tts v0.21.1 (D:\a\nerds-film\nerds-film\crates\tts)
+[1m[92m   Compiling[0m filmcraft-format v0.21.1 (D:\a\nerds-film\nerds-film\crates\format)
+[1m[92m   Compiling[0m filmcraft-interchange v0.21.1 (D:\a\nerds-film\nerds-film\crates\interchange)
+[1m[92m   Compiling[0m filmcraft-speech v0.21.1 (D:\a\nerds-film\nerds-film\crates\speech)
+[1m[92m   Compiling[0m filmcraft-edit v0.21.1 (D:\a\nerds-film\nerds-film\crates\edit)
+[1m[92m   Compiling[0m filmcraft-scopes v0.21.1 (D:\a\nerds-film\nerds-film\crates\scopes)
+[1m[92m   Compiling[0m filmcraft-engine v0.21.1 (D:\a\nerds-film\nerds-film\crates\engine)
+[1m[92m   Compiling[0m filmcraft-gpu v0.21.1 (D:\a\nerds-film\nerds-film\crates\gpu)
+[1m[92m   Compiling[0m filmcraft-ui-egui v0.21.1 (D:\a\nerds-film\nerds-film\crates\ui-egui)
+[1m[92m   Compiling[0m filmcraft v0.21.1 (D:\a\nerds-film\nerds-film\apps\filmcraft)
+[1m[92m   Compiling[0m filmcraft-platform v0.21.1 (D:\a\nerds-film\nerds-film\crates\platform)
+[1m[92m   Compiling[0m filmcraft-automation v0.21.1 (D:\a\nerds-film\nerds-film\crates\automation)
+[1m[92m   Compiling[0m filmcraft-cli v0.21.1 (D:\a\nerds-film\nerds-film\apps\filmcraft-cli)
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 18m 32s
+ok filmcraft.exe: x64, PE subsystem 2
+ok filmcraft-cli.exe: x64, PE subsystem 3
+::warning::Windows signing secrets not set (WINDOWS_CERTIFICATE or AZURE_*): leaving unsigned: D:\a\nerds-film\nerds-film\target\windows-package\x64\filmcraft.exe, D:\a\nerds-film\nerds-film\target\windows-package\x64\filmcraft-cli.exe
+==> WiX UI extension
+==> wix build
+PASS FilmCraft: 24 scope cases, folder preservation, action sequencing and registry contract. No installation performed.
+::warning::Windows signing secrets not set (WINDOWS_CERTIFICATE or AZURE_*): leaving unsigned: D:\a\nerds-film\nerds-film\dist\release\filmcraft-0.21.1-windows-x64.msi
+==> filmcraft-cli --version
+filmcraft-cli 0.21.1
+
+[32;1mName                                     [0m[32;1m    Length[0m
+[32;1m----                                     [0m [32;1m   ------[0m
+filmcraft-0.21.1-windows-x64.msi          100237312
+filmcraft-0.21.1-windows-x64-portable.zip 122812279
+
