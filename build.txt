@@ -1,0 +1,86 @@
+::warning::macOS: ad-hoc signing (no MACOS_SIGN_IDENTITY); artifacts are not notarized
+==> FilmCraft 0.21.1 for macOS (universal), identity: -, notarize: 0
+[1m[33mwarning[0m[1m: unused field `repository` in `workspace.package`[0m
+  [1m[94m--> [0mCargo.toml:11:1
+   [1m[94m|[0m
+[1m[94m11[0m [1m[94m|[0m repository = "https://github.com/storytold/filmcraft"
+   [1m[94m|[0m [1m[33m^^^^^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `cargo::unused_workspace_package_fields` is set to `warn` by default
+[1m[96mhelp[0m: consider removing the field `workspace.package.repository`
+[1m[33mwarning[0m: workspace (manifest) generated 1 warning
+[1m[92m    Updating[0m crates.io index
+[1m[33mwarning[0m: patch `egui_demo_lib v0.37.0 (https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284)` was not used in the crate graph
+[1m[33mwarning[0m: patch `egui_inspection v0.37.0 (https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284)` was not used in the crate graph
+[1m[33mwarning[0m: patch `egui_system_font_provider v0.37.0 (https://github.com/storytold/egui.git?rev=f5025284445ea19c35f746d96fc0b75468b3f560#f5025284)` was not used in the crate graph
+[1m[96mhelp[0m: Check that the patched package version and available features are compatible
+      with the dependency requirements. If the patch has a different version from
+      what is locked in the Cargo.lock file, run `cargo update` to use the new
+      version. This may also occur with an optional dependency that is not enabled.
+[1m[92m   Compiling[0m filmcraft-text v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/text)
+[1m[92m   Compiling[0m filmcraft-color v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/color)
+[1m[92m   Compiling[0m filmcraft-time v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/time)
+[1m[92m   Compiling[0m filmcraft-frame v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/frame)
+[1m[92m   Compiling[0m filmcraft-dng v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/dng)
+[1m[92m   Compiling[0m filmcraft-geom v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/geom)
+[1m[92m   Compiling[0m filmcraft-media v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/media)
+[1m[92m   Compiling[0m filmcraft-project v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/project)
+[1m[92m   Compiling[0m filmcraft-audio-dsp v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/audio-dsp)
+[1m[92m   Compiling[0m filmcraft-captions v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/captions)
+[1m[92m   Compiling[0m filmcraft-render v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/render)
+[1m[92m   Compiling[0m filmcraft-isobmff v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/isobmff)
+[1m[92m   Compiling[0m filmcraft-bitstream v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/bitstream)
+[1m[92m   Compiling[0m filmcraft-matroska v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/matroska)
+[1m[92m   Compiling[0m filmcraft-codecs v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/codecs)
+[1m[92m   Compiling[0m filmcraft-export v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/export)
+[1m[92m   Compiling[0m filmcraft-cfb v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/cfb)
+[1m[92m   Compiling[0m filmcraft-ui-egui v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/ui-egui)
+[1m[92m   Compiling[0m filmcraft-tts-text v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/tts-text)
+[1m[92m   Compiling[0m filmcraft-tts v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/tts)
+[1m[92m   Compiling[0m filmcraft-format v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/format)
+[1m[92m   Compiling[0m filmcraft-interchange v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/interchange)
+[1m[92m   Compiling[0m filmcraft-speech v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/speech)
+[1m[92m   Compiling[0m filmcraft-edit v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/edit)
+[1m[92m   Compiling[0m filmcraft-scopes v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/scopes)
+[1m[92m   Compiling[0m filmcraft-engine v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/engine)
+[1m[92m   Compiling[0m filmcraft v0.21.1 (/Users/runner/work/nerds-film/nerds-film/apps/filmcraft)
+[1m[92m   Compiling[0m filmcraft-gpu v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/gpu)
+[1m[92m   Compiling[0m filmcraft-platform v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/platform)
+[1m[92m   Compiling[0m filmcraft-automation v0.21.1 (/Users/runner/work/nerds-film/nerds-film/crates/automation)
+[1m[92m   Compiling[0m filmcraft-cli v0.21.1 (/Users/runner/work/nerds-film/nerds-film/apps/filmcraft-cli)
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 32m 05s
+Architectures in the fat file: /Users/runner/work/nerds-film/nerds-film/target/macos-package/bin/filmcraft are: x86_64 arm64 
+Architectures in the fat file: /Users/runner/work/nerds-film/nerds-film/target/macos-package/bin/filmcraft-cli are: x86_64 arm64 
+==> assembling /Users/runner/work/nerds-film/nerds-film/target/macos-package/NERDS Studio.app
+/Users/runner/work/nerds-film/nerds-film/target/macos-package/NERDS Studio.app/Contents/Info.plist: OK
+/Users/runner/work/nerds-film/nerds-film/target/macos-package/NERDS Studio.app/Contents/MacOS/FilmCraft: replacing existing signature
+/Users/runner/work/nerds-film/nerds-film/target/macos-package/NERDS Studio.app: replacing existing signature
+/Users/runner/work/nerds-film/nerds-film/target/macos-package/NERDS Studio.app: valid on disk
+/Users/runner/work/nerds-film/nerds-film/target/macos-package/NERDS Studio.app: satisfies its Designated Requirement
+==> building /Users/runner/work/nerds-film/nerds-film/dist/release/filmcraft-0.21.1-macos-universal.dmg
+Creating hybrid image...
+
+Preparing imaging engine…
+Reading Driver Descriptor Map (DDM : 0)…
+   (CRC32 $50A18E90: Driver Descriptor Map (DDM : 0))
+Reading Apple (Apple_partition_map : 1)…
+   (CRC32 $417560C2: Apple (Apple_partition_map : 1))
+Reading DiscRecording 9.0.3d5 (Apple_HFS : 2)…
+   (CRC32 $37934514: DiscRecording 9.0.3d5 (Apple_HFS : 2))
+Adding resources…
+Elapsed Time:  9.288s
+File size: 133073013 bytes, Checksum: CRC32 $803FA2F5
+Sectors processed: 521968, 521965 compressed
+Speed: 27.4MB/s
+Savings: 50.2%
+created: /Users/runner/work/nerds-film/nerds-film/dist/release/filmcraft-0.21.1-macos-universal.dmg
+/Users/runner/work/nerds-film/nerds-film/dist/release/filmcraft-0.21.1-macos-universal.dmg: valid on disk
+/Users/runner/work/nerds-film/nerds-film/dist/release/filmcraft-0.21.1-macos-universal.dmg: satisfies its Designated Requirement
+==> building /Users/runner/work/nerds-film/nerds-film/dist/release/filmcraft-cli-0.21.1-macos-universal.zip
+/Users/runner/work/nerds-film/nerds-film/target/macos-package/filmcraft-cli-0.21.1-macos-universal/filmcraft-cli: replacing existing signature
+/Users/runner/work/nerds-film/nerds-film/target/macos-package/filmcraft-cli-0.21.1-macos-universal/filmcraft-cli: valid on disk
+/Users/runner/work/nerds-film/nerds-film/target/macos-package/filmcraft-cli-0.21.1-macos-universal/filmcraft-cli: satisfies its Designated Requirement
+filmcraft-cli 0.21.1
+==> done
+-rw-r--r--@ 1 runner  staff   127M Dec  7 08:52 /Users/runner/work/nerds-film/nerds-film/dist/release/filmcraft-0.21.1-macos-universal.dmg
+-rw-r--r--  1 runner  staff    98M Dec  7 08:52 /Users/runner/work/nerds-film/nerds-film/dist/release/filmcraft-cli-0.21.1-macos-universal.zip
